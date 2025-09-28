@@ -1,0 +1,111 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+/* heading part start */
+.header{
+    display: flex;
+    justify-content: space-around;
+}
+.logo img{
+    height: 30px;
+    width: 120px;
+    border-radius: 10px;
+}
+ul{
+    list-style: none;
+    display: flex;
+}
+ul li a{
+    text-decoration: none;
+    padding: 5px;
+}
+/* heading part end */
+.banner{
+    color: white;
+    background: url(images/banner.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+.container{
+    width: 200px;
+    margin: 0px auto;
+    padding: 20px 0px;
+}
+.container h1{font-size: 20px;
+}
+.container p{
+    font-size: 12px;
+}
+.container button{
+    border: none;
+    background: blue;
+    color: white;
+    text-transform: uppercase;
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 0px;
+}
+
+/* banner part end */
+/* service part start */
+.service{
+text-align: center;
+background: url(images/service-background.jpg);
+background-repeat: no-repeat;
+background-position: center center;
+background-size: cover;
+color: white;
+padding: 30px 0px;
+
+}
+.heading-text{
+    width: 50%;
+    margin: 0px auto;
+}
+.heading-text h1{
+
+}
+.heading-text p{
+
+}
+.content{
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 0px;
+}
+.content .single-content{
+
+}
+.content .single-content img{
+height: 100px;
+width: 100px;
+border-radius: 50%;
+}
+.content .single-content h2{
+
+}
+.content .single-content p{
+/* service part end */
+}
+.rating{
+    text-align: center;
+    background: url(images/banner.png) no-repeat center center;
+    background-size: cover;
+    padding: 40px 0px;
+}
+.rating-text{
+    color: white;
+}
+.circle{
+    height: 70px;
+    width: 70px;
+    border: 1px solid black;
+    border-radius: 50%;
+}
+.circle h3{
+    padding-top: 15px;
+}
+/* service part end */
